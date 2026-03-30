@@ -1,0 +1,19 @@
+Option 1: ct=PMX, mt=swap, popSize=100, iteration=100, Best Fitness=11222.45, Average of Bests=12117.40
+Option 2: ct=PMX, mt=swap, popSize=100, iteration=1000, Best Fitness=9478.92, Average of Bests=10318.71
+Option 3: ct=PMX, mt=swap, popSize=1000, iteration=100, Best Fitness=8856.31, Average of Bests=9914.46
+Option 4: ct=PMX, mt=swap, popSize=1000, iteration=1000, Best Fitness=9163.61, Average of Bests=9669.85
+Option 5: ct=PMX, mt=insert, popSize=100, iteration=100, Best Fitness=10418.98, Average of Bests=12019.01
+Option 6: ct=PMX, mt=insert, popSize=100, iteration=1000, Best Fitness=8042.68, Average of Bests=8588.49
+Option 7: ct=PMX, mt=insert, popSize=1000, iteration=100, Best Fitness=8357.68, Average of Bests=9704.95
+Option 8: ct=PMX, mt=insert, popSize=1000, iteration=1000, Best Fitness=7970.94, Average of Bests=8626.29
+Option 9: ct=CX, mt=swap, popSize=100, iteration=100, Best Fitness=12167.64, Average of Bests=13545.85
+Option 10: ct=CX, mt=swap, popSize=100, iteration=1000, Best Fitness=9196.17, Average of Bests=9950.22
+Option 11: ct=CX, mt=swap, popSize=1000, iteration=100, Best Fitness=10225.00, Average of Bests=10627.06
+Option 12: ct=CX, mt=swap, popSize=1000, iteration=1000, Best Fitness=9343.68, Average of Bests=10279.22
+Option 13: ct=CX, mt=insert, popSize=100, iteration=100, Best Fitness=12291.64, Average of Bests=13045.71
+Option 14: ct=CX, mt=insert, popSize=100, iteration=1000, Best Fitness=8053.28, Average of Bests=9001.62
+Option 15: ct=CX, mt=insert, popSize=1000, iteration=100, Best Fitness=9841.41, Average of Bests=10774.71
+Option 16: ct=CX, mt=insert, popSize=1000, iteration=1000, Best Fitness=7989.42, Average of Bests=8551.25
+
+Overall Best Fitness: 7970.94
+Overall Best Tour: [0, 48, 31, 44, 18, 40, 7, 8, 9, 32, 42, 14, 23, 47, 45, 15, 49, 19, 22, 43, 33, 34, 35, 38, 39, 36, 37, 4, 5, 3, 24, 11, 50, 10, 51, 13, 12, 26, 27, 25, 46, 28, 29, 1, 6, 41, 20, 16, 2, 17, 30, 21]
